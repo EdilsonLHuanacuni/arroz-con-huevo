@@ -10,9 +10,6 @@
     },
     {
       "item": "peruviansdelight:french_fries"
-    },
-    {
-      "item": "minecraft:bowl"
     }
   ],
   "result": {
@@ -20,3 +17,4 @@
     "count": 1
   }
 }
+
