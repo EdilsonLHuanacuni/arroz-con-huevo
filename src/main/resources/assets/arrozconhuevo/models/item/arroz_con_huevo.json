@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "arrozconhuevo:item/arroz_con_huevo"
+  }
+}
